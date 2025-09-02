@@ -32,5 +32,5 @@ ColorPicker — мобильное приложение для работы с �
 - Кастомизация под ваш бренд: от $150
 
 📩 Для покупки:  
-- Telegram: [ссылка]  
-- Email: [ссылка]  
+- Telegram: (Ссылка)[https://t.me/qqRSforever]  
+- Email: timofeymaryin9@gmail.com
